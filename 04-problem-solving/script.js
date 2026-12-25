@@ -21,17 +21,17 @@
 // console.log(result)
 
 
-let n = 10;
+// let n = 10;
 // generate
-let array= Array.from({length:n}, (value,index)=>{
-    return index+1
-})
-console.log(array)
+// let array= Array.from({length:n}, (value,index)=>{
+//     return index+1
+// })
+// console.log(array)
 // calculate sum using reduce 
-let sum = array.reduce((acc,value)=>{
-    return acc + value
-},0);
-console.log("sum:", sum)
+// let sum = array.reduce((acc,value)=>{
+//     return acc + value
+// },0);
+// console.log("sum:", sum)
 
 // let array = [10, 20, 30];
 
@@ -41,3 +41,23 @@ console.log("sum:", sum)
 // });
 
 // console.log(result)
+
+// 2nd solution
+// it is a simple method 
+// console.time()
+// const num = 61; 
+// let sum =0; 
+// for(i=0; i<=num; i++){
+//     sum +=i
+// }
+// console.log(sum)
+
+// console.timeEnd()
+
+// solution no 3 
+
+// let n = 11;
+
+// let sum = (n * (n + 1)) / 2;
+
+// console.log(sum); 
